@@ -5,7 +5,7 @@
 <h1 align="center">BAR</h1>
 
 <p align="center">
-  A lightweight Windows 11 Bluetooth A2DP audio receiver with per-device volume control, live VU peak meters, and system tray playback.
+  <strong>Bluetooth Audio Receiver</strong> for Windows 11 — per-device volume control, live VU peak meters, and system tray playback.
 </p>
 
 <p align="center">
