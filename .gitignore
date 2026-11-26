@@ -1,0 +1,30 @@
+# Build outputs
+bin/
+obj/
+out/
+Publish/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Test & coverage results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet / Packages
+*.nupkg
+*.snupkg
+packages/
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
