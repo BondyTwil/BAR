@@ -11,7 +11,15 @@
     <AssemblyName>BAR</AssemblyName>
     <RootNamespace>BAR.App</RootNamespace>
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ApplicationIcon>Assets\bar.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Product>BAR</Product>
+    <Description>Windows Bluetooth A2DP audio receiver with per-device volume control</Description>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\bar.ico" />
+  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />

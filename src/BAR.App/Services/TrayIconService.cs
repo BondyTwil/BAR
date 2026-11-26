@@ -56,6 +56,21 @@ public sealed class TrayIconService : IDisposable
 
     private static (Drawing.Icon Icon, nint Handle) CreateTrayIcon()
     {
+        try
+        {
+            var resourceInfo = System.Windows.Application.GetResourceStream(
+                new Uri("pack://application:,,,/Assets/bar.ico", UriKind.Absolute));
+            if (resourceInfo?.Stream != null)
+            {
+                using var stream = resourceInfo.Stream;
+                return (new Drawing.Icon(stream, 32, 32), 0);
+            }
+        }
+        catch
+        {
+            // Fall back to programmatic icon if resource load fails
+        }
+
         using var bitmap = new Drawing.Bitmap(32, 32);
         using var g = Drawing.Graphics.FromImage(bitmap);
         g.SmoothingMode = Drawing2D.SmoothingMode.AntiAlias;

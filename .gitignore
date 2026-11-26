@@ -3,6 +3,7 @@ bin/
 obj/
 out/
 Publish/
+publish/
 
 # Visual Studio / Rider / VS Code
 .vs/

@@ -3,6 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:models="clr-namespace:BAR.App.Models"
         Title="BAR"
+        Icon="pack://application:,,,/Assets/bar.ico"
         Width="740"
         Height="620"
         MinWidth="600"
