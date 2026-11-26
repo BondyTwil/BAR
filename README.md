@@ -1,6 +1,6 @@
 # BAR
 
-**BAR** is a native Windows 11 Bluetooth A2DP audio receiver. It turns your PC into a wireless speaker for paired phones, tablets, or handhelds, routes incoming audio to your active Windows playback device, and gives each connected device its own volume fader, mute control, and live peak level meter.
+**BAR** (Bluetooth Audio Receiver) is a native Windows 11 Bluetooth A2DP audio receiver. It turns your PC into a wireless speaker for paired phones, tablets, or handhelds, routes incoming audio to your active Windows playback device, and gives each connected device its own volume fader, mute control, and live peak level meter.
 
 ## Features
 
